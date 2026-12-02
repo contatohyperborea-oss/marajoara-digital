@@ -439,6 +439,24 @@ h1{
   color:var(--verde);
 }
 
+.evento-foto{
+  grid-column:1 / -1;
+  margin:0;
+}
+
+.evento-foto img{
+  display:block;
+  width:min(100%,360px);
+  height:auto;
+  border-radius:10px;
+}
+
+.evento-foto figcaption{
+  margin-top:6px;
+  font-size:12px;
+  color:var(--suave);
+}
+
 #historico{
   margin-top:35px;
 }
@@ -995,7 +1013,17 @@ capa.addEventListener(
 */
 
 const eventos = [
-
+  {
+    titulo:'Decoração de Natal no Marajoara III',
+    data:'2026-11-27',
+    local:'Área comum',
+    descricao:'Sandra e Margarete decoraram a área comum do Marajoara III com luzes de Natal.',
+    foto:{
+      src:'assets/eventos/natal-marajoara-2026.webp',
+      alt:'Luzes de Natal iluminam plantas e bancos da área comum do Marajoara III à noite.',
+      credito:'Foto: Sandra'
+    }
+  }
 ];
 
 /* =====================================
@@ -1089,6 +1117,26 @@ function criarEvento(evento){
   }
 
   card.append(dataBox,conteudo);
+
+  if(evento.foto){
+    const figura = document.createElement('figure');
+    figura.className = 'evento-foto';
+
+    const imagem = document.createElement('img');
+    imagem.src = evento.foto.src;
+    imagem.alt = evento.foto.alt;
+    imagem.loading = 'lazy';
+    imagem.decoding = 'async';
+    figura.append(imagem);
+
+    if(evento.foto.credito){
+      const legenda = document.createElement('figcaption');
+      legenda.textContent = evento.foto.credito;
+      figura.append(legenda);
+    }
+
+    card.append(figura);
+  }
 
   return card;
 }
