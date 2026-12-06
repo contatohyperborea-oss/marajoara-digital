@@ -121,7 +121,7 @@ button:focus-visible{
 }
 
 .marca-texto strong{
-  font:bold 22px Georgia,serif;
+  font:bold 22px var(--fonte-editorial);
 }
 
 .marca-texto small{
@@ -258,7 +258,7 @@ main{
 
 .capa-fundo strong{
   font:bold clamp(20px,3vw,39px)
-    Georgia,serif;
+    var(--fonte-editorial);
 }
 
 .capa-fundo small{
@@ -303,8 +303,7 @@ main{
 }
 
 h1,h2,h3{
-  font-family:Georgia,
-    "Times New Roman",serif;
+  font-family:var(--fonte-editorial);
   line-height:1.18;
   text-wrap:balance;
 }
@@ -412,7 +411,7 @@ h1{
 }
 
 .data-box b{
-  font:bold 30px/1 Georgia,serif;
+  font:bold 30px/1 var(--fonte-editorial);
 }
 
 .data-box span{
@@ -632,6 +631,7 @@ h1{
   }
 }
 </style>
+  <link rel="stylesheet" href="/assets/tipografia-marajoara.css">
 </head>
 
 <body>
@@ -769,9 +769,7 @@ h1{
           Programação do edifício
         </span>
 
-        <h1 id="titulo-agenda">
-          Nossa agenda
-        </h1>
+        <h1 id="titulo-agenda" class="titulo-gagalin"><span class="titulo-texto">Nossa agenda</span><img src="/assets/tipografia/nossa-agenda.webp" alt="" width="1300" height="152" decoding="async"></h1>
 
         <p>
           Um espaço para acompanhar encontros,

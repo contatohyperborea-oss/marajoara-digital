@@ -130,7 +130,7 @@ button:focus-visible{
 }
 
 .marca-texto strong{
-  font:bold 22px Georgia,serif;
+  font:bold 22px var(--fonte-editorial);
 }
 
 .marca-texto small{
@@ -263,7 +263,7 @@ span:last-child{
 
 .capa-fundo strong{
   font:bold clamp(20px,3vw,39px)
-    Georgia,serif;
+    var(--fonte-editorial);
 }
 
 .capa-fundo small{
@@ -310,8 +310,7 @@ span:last-child{
 }
 
 h1,h2,h3{
-  font-family:Georgia,
-    "Times New Roman",serif;
+  font-family:var(--fonte-editorial);
   line-height:1.18;
   text-wrap:balance;
 }
@@ -612,6 +611,7 @@ h1{
 
 }
 </style>
+  <link rel="stylesheet" href="/assets/tipografia-marajoara.css">
 </head>
 
 <body>
@@ -754,9 +754,7 @@ h1{
           Informações da comunidade
         </span>
 
-        <h1 id="titulo-comunicados">
-          Avisos e comunicados
-        </h1>
+        <h1 id="titulo-comunicados" class="titulo-gagalin"><span class="titulo-texto">Avisos e comunicados</span><img src="/assets/tipografia/avisos-comunicados.webp" alt="" width="1300" height="98" decoding="async"></h1>
 
         <p>
           Um espaço para consultar orientações,

@@ -1,0 +1,46 @@
+/* Identidade editorial do Jornal Marajoara III. */
+@font-face {
+  font-family: "Bree Serif";
+  src: url("/assets/fonts/bree-serif-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --fonte-editorial: "Bree Serif", Georgia, "Times New Roman", serif;
+  --fonte-leitura: "Arial Nova Cond", "Arial Nova Condensed", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body { font-family: var(--fonte-leitura); }
+
+.titulo-gagalin img {
+  display: inline-block;
+  width: auto;
+  height: .87em;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: left center;
+  vertical-align: -.03em;
+}
+
+.titulo-gagalin > .titulo-texto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (forced-colors: active) {
+  .titulo-gagalin img { display: none; }
+  .titulo-gagalin > .titulo-texto {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    white-space: normal;
+  }
+}
