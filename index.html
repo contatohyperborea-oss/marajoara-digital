@@ -62,19 +62,14 @@
     .video-acao a { color: var(--suave); font-size: 11px; opacity: .8; text-decoration: none; }
     .video-acao a:hover { text-decoration: underline; opacity: 1; }
 
-    /* Banner do jornal */
-    .conteudo { padding: 12px 0 25px; }
-    .jornal-link { display: block; text-decoration: none; border-radius: 12px; box-shadow: var(--sombra); transition: transform .2s, box-shadow .2s; }
-    .jornal-link:hover { transform: translateY(-2px); box-shadow: 0 14px 30px #2D180A22; }
+    /* Imagens dos banners */
     .imagem-box { border: 1px solid #D8C8B1; background: linear-gradient(130deg, #F2E3C7, #E3C9A3); }
     .imagem-box img { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
     .imagem-fundo { position: absolute; inset: 0; display: grid; place-content: center; gap: 8px; padding: 15px; color: var(--terra2); text-align: center; }
     .imagem-fundo strong { font: bold clamp(19px, 3vw, 34px)/1.2 Georgia, serif; }
     .imagem-fundo small { font-size: clamp(11px, 1.5vw, 15px); }
-    .link-discreto { display: block; margin: 7px 2px 0; color: var(--terra2); text-align: right; font-size: 13px; font-weight: 750; text-decoration: none; }
-    .link-discreto:hover { text-decoration: underline; }
 
-    /* Agenda e comunicados */
+    /* Banners do portal */
     .secao-titulo { display: flex; align-items: center; gap: 12px; margin: 22px 0 12px; }
     .secao-titulo h2 { margin: 0; font: bold clamp(22px, 3vw, 29px)/1.2 Georgia, serif; }
     .secao-titulo::after { content: ""; height: 1px; background: var(--borda); flex: 1; }
@@ -82,16 +77,15 @@
     .tile { display: block; min-width: 0; overflow: hidden; border: 1px solid var(--borda); border-radius: 12px; background: #FFFDF9; text-decoration: none; transition: transform .2s, box-shadow .2s, border-color .2s; }
     .tile:hover { transform: translateY(-2px); border-color: #C8A78C; box-shadow: var(--sombra); }
     .tile .imagem-box { border: 0; border-radius: 0; }
-    .tile .imagem-fundo strong { font-size: clamp(18px, 2.2vw, 29px); }
-    .tile-legenda { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 9px; padding: 11px 14px; font-size: 13px; }
+    .tile .imagem-fundo strong { font-size: clamp(13px, 2vw, 21px); }
+    #historia img { object-fit: cover; }
+    main { padding-bottom: 25px; }
+    .tile-legenda { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 9px; padding: clamp(7px, 1.5vw, 14px); font-size: 13px; }
     .tile-legenda strong, .estado { font-weight: 800; }
     .estado { color: var(--terra2); font-size: 12px; }
     .tile:hover .estado { text-decoration: underline; }
 
-    /* História e rodapé */
-    .historia { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0 25px; padding: 17px 19px; background: #F4EBD9; border: 1px solid var(--borda); border-radius: 12px; }
-    .historia h2 { margin: 0; font: bold clamp(19px, 2.4vw, 25px) Georgia, serif; }
-    .historia p { margin: 0; color: var(--suave); font-size: 13px; }
+    /* Rodapé */
     footer { padding: 15px; background: var(--terra2); color: #F5E8D5; text-align: center; font-size: 12px; }
 
     /* Navegação móvel */
@@ -103,7 +97,7 @@
       .menu a:hover, .menu a:focus-visible { background: var(--creme); border-color: var(--terra); }
     }
     @media (max-width: 650px) {
-      .grade { grid-template-columns: 1fr; gap: 12px; }
+      .grade { gap: 10px; }
       .secao-titulo { margin-top: 19px; }
     }
     @media (max-width: 500px) {
@@ -114,9 +108,7 @@
       .marca-texto strong { font-size: 17px; }
       .marca-texto small { font-size: 9px; }
       .video-box, .imagem-box { border-radius: 9px; }
-      .conteudo { padding: 8px 0 17px; }
       .secao-titulo { margin: 18px 0 10px; }
-      .historia { margin: 12px 0 18px; padding: 14px; }
       .tile .imagem-box { border-radius: 0; }
     }
     @media (min-width: 901px) {
@@ -127,24 +119,14 @@
       .menu { gap: 23px; }
       .menu a { padding: 9px 0; border-bottom: 2px solid transparent; }
       .menu a:hover, .menu a:focus-visible { border-bottom-color: var(--terra); }
-      main > .container { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); align-items: stretch; column-gap: 24px; row-gap: 24px; padding-top: 28px; }
-      main > .container > section:first-of-type { min-width: 0; padding-top: 0 !important; }
+      main > .container { padding-top: 16px; }
       .video-box { border-radius: 15px; }
-      #jornal { display: flex; flex-direction: column; min-width: 0; margin: 0; padding: 15px; gap: 12px; background: #FFFDF9; border: 1px solid var(--borda); border-radius: 15px; box-shadow: var(--sombra); }
-      #jornal::before { content: "ARQUIVO DIGITAL"; display: block; color: var(--verde); font-size: 11px; font-weight: 850; letter-spacing: .14em; }
-      #jornal .jornal-link, #jornal .imagem-box { border-radius: 9px; box-shadow: none; }
-      #jornal .link-discreto { margin: auto 0 0; padding: 11px 15px; background: var(--terra); color: #fff; border-radius: 9px; text-align: center; font-size: 13px; font-weight: 800; }
-      #jornal .link-discreto:hover { background: var(--terra2); text-decoration: none; }
-      main > .container > section:nth-of-type(3) { grid-column: 1 / -1; min-width: 0; }
       .secao-titulo { margin: 8px 0 17px; }
       .secao-titulo h2 { font-size: 29px; }
-      .grade { gap: 24px; }
+      .grade { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
       .tile { border-radius: 15px; box-shadow: 0 7px 26px #2D180A0C; }
       .tile .imagem-box { border-radius: 0; }
       .tile-legenda { padding: 13px 17px; font-size: 14px; }
-      #historia { grid-column: 1 / -1; margin: 0 0 28px; padding: 22px 26px; }
-      #historia h2 { font-size: 25px; }
-      #historia p { font-size: 14px; }
       footer { padding: 19px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -191,40 +173,37 @@
         </div>
       </section>
 
-      <section class="conteudo" id="jornal" aria-labelledby="titulo-jornal">
-        <h2 class="sr-only" id="titulo-jornal">Jornal Marajoara III</h2>
-        <a class="jornal-link" href="jornal.html" aria-label="Abrir o Jornal Marajoara III">
-          <span class="imagem-box">
-            <span class="imagem-fundo"><strong>Jornal Marajoara III</strong><small>Notícias, melhorias e memória do edifício</small></span>
-            <img src="assets/banner-jornal-marajoara3.webp" width="1920" height="1080" loading="eager" decoding="async" alt="Capa do Jornal Marajoara III. Toque para abrir o jornal.">
-          </span>
-        </a>
-        <a class="link-discreto" href="jornal.html">Abrir o jornal ↗</a>
-      </section>
-
       <section aria-labelledby="titulo-portal">
         <div class="secao-titulo"><h2 id="titulo-portal">Explore o Marajoara III</h2></div>
         <div class="grade">
-          <a class="tile" id="agenda" href="agenda.html" aria-label="Abrir Agenda e Eventos do Marajoara III">
-            <span class="imagem-box">
-              <span class="imagem-fundo"><strong>Agenda e Eventos</strong><small>Encontros e datas importantes</small></span>
-              <img src="assets/banner-agenda-eventos.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Banner de Agenda e Eventos">
+          <a class="tile" id="jornal" href="jornal.html">
+            <span class="imagem-box" aria-hidden="true">
+              <span class="imagem-fundo"><strong>Jornal Marajoara III</strong></span>
+              <img src="assets/banner-jornal-marajoara3.webp" loading="lazy" decoding="async" alt="">
+            </span>
+            <span class="tile-legenda"><strong>Jornal Marajoara III</strong><span class="estado">Abrir jornal ↗</span></span>
+          </a>
+          <a class="tile" id="agenda" href="agenda.html">
+            <span class="imagem-box" aria-hidden="true">
+              <span class="imagem-fundo"><strong>Agenda e Eventos</strong></span>
+              <img src="assets/banner-agenda-eventos.webp" loading="lazy" decoding="async" alt="">
             </span>
             <span class="tile-legenda"><strong>Agenda e Eventos</strong><span class="estado">Acessar agenda ↗</span></span>
           </a>
-          <a class="tile" id="comunicados" href="comunicados.html" aria-label="Abrir Comunicados do Marajoara III">
-            <span class="imagem-box">
-              <span class="imagem-fundo"><strong>Comunicados</strong><small>Informações do edifício</small></span>
-              <img src="assets/banner-comunicados.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Banner de Comunicados">
+          <a class="tile" id="comunicados" href="comunicados.html">
+            <span class="imagem-box" aria-hidden="true">
+              <span class="imagem-fundo"><strong>Comunicados</strong></span>
+              <img src="assets/banner-comunicados.webp" loading="lazy" decoding="async" alt="">
             </span>
             <span class="tile-legenda"><strong>Comunicados</strong><span class="estado">Ver comunicados ↗</span></span>
           </a>
+          <a class="tile" id="historia" href="historia.html">
+            <span class="imagem-box" aria-hidden="true">
+              <span class="imagem-fundo"><strong>Nossa História</strong></span>
+            </span>
+            <span class="tile-legenda"><strong>Nossa História</strong><span class="estado">Conhecer a história ↗</span></span>
+          </a>
         </div>
-      </section>
-
-      <section class="historia" id="historia" aria-labelledby="titulo-historia">
-        <h2 id="titulo-historia">Nossa História</h2>
-        <p>Memórias do Edifício Marajoara III · Em preparação</p>
       </section>
     </div>
   </main>
